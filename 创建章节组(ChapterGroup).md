@@ -7,7 +7,6 @@ QuestApi.chapterGroup(context => {
     context.chapterGroup("chapter_group_id")
         .withTitle("章节组标题")
         .withDescription("章节组描述")
-        .withIcon(ItemStack.of("minecraft:bookshelf")) // 设置图标
         .withTags(["tag1", "tag2"]) // 设置标签
         .disableToast(false); // 禁用提示
 });
