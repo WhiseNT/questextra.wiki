@@ -10,7 +10,7 @@ QuestApi.quest(context => {
     context.quest("quest_id")
         .withTitle("任务标题")
         .withDescription("任务描述")
-        .withPosition(100, 100) // 设置任务在GUI中的位置
+        .withPosition(0, 0) // 设置任务坐标
         .withSubtitle("子标题")
         .withOptional(false) // 是否为可选任务
         .withHideDetailsUntilStartable(Tristate.DEFAULT) // 隐藏详情直到可开始
