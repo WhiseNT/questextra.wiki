@@ -11,7 +11,7 @@ QuestApi.task(context => {
     // 创建物品任务目标 - 使用单参数方法
     context.itemTask("item_task_id")
         .withTitle("收集物品")
-        .withItem(ItemStack.of("minecraft:diamond", 10)) // 需要收集的物品
+        .withItem("minecraft:diamond") // 需要收集的物品
         .withCount(10) // 需要的数量
         .withConsumeItems(Tristate.TRUE) // 是否消耗物品
         .withOnlyFromCrafting(Tristate.FALSE) // 是否仅来自合成
@@ -31,7 +31,7 @@ QuestApi.task(context => {
 QuestApi.task(context => {
     context.itemTask("item_task_id", "quest_id")
         .withTitle("收集物品")
-        .withItem(ItemStack.of("minecraft:diamond", 10))
+        .withItem("minecraft:diamond")
         .withCount(10)
         .withConsumeItems(Tristate.TRUE)
         .withIcon(ItemStack.of("minecraft:diamond"))
@@ -48,7 +48,7 @@ QuestApi.task(context => {
     context.itemTask("collect_diamonds", "quest_id")
         .withTitle("收集钻石")
         .withDescription("收集10个钻石")
-        .withItem(ItemStack.of("minecraft:diamond")) // 需要收集的物品
+        .withItem("minecraft:diamond") // 需要收集的物品
         .withCount(10) // 需要的数量
         .withConsumeItems(Tristate.TRUE) // 是否消耗物品
         .withOnlyFromCrafting(Tristate.FALSE) // 是否仅来自合成
@@ -70,7 +70,7 @@ QuestApi.task(context => {
         .withTitle("获得经验")
         .withDescription("获得100点经验值")
         .withValue(100) // 需要的经验值
-        .withIcon(ItemStack.of("minecraft:experience_bottle")) // 设置图标
+        .withIcon("minecraft:experience_bottle") // 设置图标
         .withTags(["progression", "experience"]) // 设置标签
         .disableToast(false); // 禁用提示
 });
@@ -86,7 +86,7 @@ QuestApi.task(context => {
         .withDescription("击杀10只僵尸")
         .withEntity("minecraft:zombie") // 需要击杀的生物
         .withValue(10) // 需要击杀的数量
-        .withIcon(ItemStack.of("minecraft:zombie_spawn_egg")) // 设置图标
+        .withIcon("minecraft:zombie_spawn_egg") // 设置图标
         .withTags(["combat", "zombie"]) // 设置标签
         .disableToast(false); // 禁用提示
 });
@@ -100,7 +100,7 @@ QuestApi.task(context => {
     context.customTask("custom_quest", "quest_id")
         .withTitle("自定义任务")
         .withDescription("通过自定义逻辑完成的任务")
-        .withIcon(ItemStack.of("minecraft:command_block")) // 设置图标
+        .withIcon("minecraft:command_block") // 设置图标
         .withTags(["custom", "scripted"]) // 设置标签
         .disableToast(false); // 禁用提示
 });
@@ -115,7 +115,7 @@ QuestApi.task(context => {
         .withTitle("获得钻石进度")
         .withDescription("达成"获得钻石"进度")
         .withAdvancement("minecraft:story/mine_diamond") // 需要达成的进度
-        .withIcon(ItemStack.of("minecraft:diamond")) // 设置图标
+        .withIcon("minecraft:diamond") // 设置图标
         .withTags(["progression", "advancement"]) // 设置标签
         .disableToast(false); // 禁用提示
 });
@@ -130,7 +130,7 @@ QuestApi.task(context => {
         .withTitle("前往下界")
         .withDescription("进入下界维度")
         .withDimension("minecraft:nether") // 需要前往的维度
-        .withIcon(ItemStack.of("minecraft:nether_portal")) // 设置图标
+        .withIcon("minecraft:nether_portal") // 设置图标
         .withTags(["exploration", "dimension"]) // 设置标签
         .disableToast(false); // 禁用提示
 });
@@ -145,7 +145,7 @@ QuestApi.task(context => {
         .withTitle("探索沙漠")
         .withDescription("进入沙漠生物群系")
         .withBiome("minecraft:desert") // 需要探索的生物群系
-        .withIcon(ItemStack.of("minecraft:sand")) // 设置图标
+        .withIcon("minecraft:sand") // 设置图标
         .withTags(["exploration", "biome"]) // 设置标签
         .disableToast(false); // 禁用提示
 });
@@ -159,7 +159,7 @@ QuestApi.task(context => {
     context.checkmarkTask("manual_check", "quest_id")
         .withTitle("手动确认")
         .withDescription("手动勾选以完成任务")
-        .withIcon(ItemStack.of("minecraft:paper")) // 设置图标
+        .withIcon("minecraft:paper") // 设置图标
         .withTags(["manual", "check"]) // 设置标签
         .disableToast(false); // 禁用提示
 });
@@ -174,7 +174,7 @@ QuestApi.task(context => {
         .withTitle("存储能量")
         .withDescription("在设备中存储1000单位能量")
         .withValue(1000) // 需要的能量值
-        .withIcon(ItemStack.of("minecraft:redstone")) // 设置图标
+        .withIcon("minecraft:redstone") // 设置图标
         .withTags(["tech", "energy"]) // 设置标签
         .disableToast(false); // 禁用提示
 });
@@ -190,7 +190,7 @@ QuestApi.task(context => {
         .withTitle("存储能量")
         .withDescription("在设备中存储1000单位能量")
         .withValue(1000) // 需要的能量值
-        .withIcon(ItemStack.of("minecraft:redstone")) // 设置图标
+        .withIcon("minecraft:redstone") // 设置图标
         .withTags(["tech", "energy"]) // 设置标签
         .disableToast(false); // 禁用提示
 });
@@ -206,7 +206,7 @@ QuestApi.task(context => {
         .withDescription("收集1000mb水")
         .withFluid("minecraft:water") // 需要的流体
         .withValue(1000) // 需要的流体量
-        .withIcon(ItemStack.of("minecraft:water_bucket")) // 设置图标
+        .withIcon("minecraft:water_bucket") // 设置图标
         .withTags(["fluid", "collection"]) // 设置标签
         .disableToast(false); // 禁用提示
 });
@@ -225,7 +225,7 @@ QuestApi.task(context => {
         .withY(64) // Y坐标
         .withZ(100) // Z坐标
         .withRadius(10) // 半径
-        .withIcon(ItemStack.of("minecraft:map")) // 设置图标
+        .withIcon("minecraft:map") // 设置图标
         .withTags(["exploration", "location"]) // 设置标签
         .disableToast(false); // 禁用提示
 });
@@ -240,7 +240,7 @@ QuestApi.task(context => {
         .withTitle("达成阶段")
         .withDescription("达成特定游戏阶段")
         .withStage("game_stage_name") // 需要的阶段
-        .withIcon(ItemStack.of("minecraft:book")) // 设置图标
+        .withIcon("minecraft:book") // 设置图标
         .withTags(["progression", "stage"]) // 设置标签
         .disableToast(false); // 禁用提示
 });
@@ -256,7 +256,7 @@ QuestApi.task(context => {
         .withDescription("游戏时间达到1000分钟")
         .withStat("minecraft:custom:minecraft:play_one_minute") // 需要的统计
         .withValue(60000) // 需要的统计值（游戏时间以tick为单位）
-        .withIcon(ItemStack.of("minecraft:clock")) // 设置图标
+        .withIcon("minecraft:clock") // 设置图标
         .withTags(["statistic", "time"]) // 设置标签
         .disableToast(false); // 禁用提示
 });
@@ -271,7 +271,7 @@ QuestApi.task(context => {
         .withTitle("找到村庄")
         .withDescription("找到一个村庄")
         .withStructure("minecraft:village") // 需要探索的结构
-        .withIcon(ItemStack.of("minecraft:map")) // 设置图标
+        .withIcon("minecraft:map") // 设置图标
         .withTags(["exploration", "structure"]) // 设置标签
         .disableToast(false); // 禁用提示
 });
@@ -284,23 +284,23 @@ QuestApi.task(context => {
     // 为同一个任务创建多个不同类型的子任务
     context.itemTask("collect_wood", "quest_id")
         .withTitle("收集木头")
-        .withItem(ItemStack.of("minecraft:oak_log"))
+        .withItem("minecraft:oak_log")
         .withCount(10)
-        .withIcon(ItemStack.of("minecraft:oak_log"));
+        .withIcon("minecraft:oak_log");
         
     context.xpTask("gain_xp", "quest_id")
         .withTitle("获得经验")
         .withValue(50)
-        .withIcon(ItemStack.of("minecraft:experience_bottle"));
+        .withIcon("minecraft:experience_bottle");
         
     context.killTask("kill_mob", "quest_id")
         .withTitle("击杀生物")
         .withEntity("minecraft:zombie")
         .withValue(5)
-        .withIcon(ItemStack.of("minecraft:zombie_spawn_egg"));
+        .withIcon("minecraft:zombie_spawn_egg");
         
     context.checkmarkTask("manual_check", "quest_id")
         .withTitle("手动确认")
-        .withIcon(ItemStack.of("minecraft:paper"));
+        .withIcon("minecraft:paper");
 });
 ```
