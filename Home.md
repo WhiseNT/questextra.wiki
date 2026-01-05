@@ -4,10 +4,9 @@ QuestExtra 是一个为 Minecraft FTB Quests 模组提供扩展功能的模组�
 
 ### 主要特性
 
-- **KubeJS 支持**：通过KubeJS脚本程序化生成和修改任务。
+- **KubeJS 支持**：提供了KJS事件、QuestApi和QuestUtils，允许用户通过脚本编写和修改FTB任务
 - **自动本地化支持**：在 title、subtitle、description 中直接输入本地化键即可自动本地化
 - **批量任务复制**：支持一次性复制多个任务，保留相对位置，但不附带依赖关系
-- **实用工具方法**：提供 QuestUtils 类，包含各种实用方法
 
 ---
 
