@@ -24,7 +24,7 @@ QuestApi.quest(context => {
         .withSize(1.0) // 任务大小
         .withMinRequiredDependencies(0) // 最小依赖数
         .withIgnoreRewardBlocking(false) // 忽略奖励阻塞
-        .withIcon(ItemStack.of("minecraft:diamond")) // 设置图标
+        .withIcon(Item.of("minecraft:diamond")) // 设置图标
         .withTags(["tag1", "tag2"]) // 设置标签
         .disableToast(false); // 禁用提示
 });
