@@ -13,13 +13,13 @@ QuestApi.quest(context => {
         .withPosition(0, 0) // 设置任务坐标
         .withSubtitle("子标题")
         .withOptional(false) // 是否为可选任务
-        .withHideDetailsUntilStartable(Tristate.DEFAULT) // 隐藏详情直到可开始
-        .withHideUntilComplete(Tristate.DEFAULT) // 直到完成前隐藏
-        .withHideText(Tristate.DEFAULT) // 隐藏文本
+        .withHideDetailsUntilStartable(Tristate.DEFAULT) // 使用默认的隐藏详情直到可开始
+        .withHideUntilComplete(Tristate.DEFAULT) // 使用默认的直到完成前隐藏
+        .withHideText(Tristate.DEFAULT) // 使用默认的隐藏文本
         .withCustomClickAction(false) // 自定义点击动作
         .withCustomClick("") // 自定义点击命令
         .withDisableToast(false) // 禁用完成提示
-        .withDisableJEI(Tristate.DEFAULT) // 禁用JEI集成
+        .withDisableJEI(Tristate.DEFAULT) // 使用默认的禁用JEI设置
         .withShape("default") // 任务形状
         .withSize(1.0) // 任务大小
         .withMinRequiredDependencies(0) // 最小依赖数
