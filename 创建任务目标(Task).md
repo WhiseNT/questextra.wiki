@@ -151,7 +151,6 @@ QuestApi.task(context => {
     // 创建勾选任务目标
     context.checkmarkTask("manual_check", "quest_id")
         .withTitle("手动确认")
-        .withDescription("手动勾选以完成任务")
         .withIcon("minecraft:paper") // 设置图标
         .withTags(["manual", "check"]) // 设置标签
         .disableToast(false); // 禁用提示
@@ -165,7 +164,6 @@ QuestApi.task(context => {
     // 创建能量任务目标
     context.energyTask("store_energy", "quest_id")
         .withTitle("存储能量")
-        .withDescription("在设备中存储1000单位能量")
         .withValue(1000) // 需要的能量值
         .withIcon("minecraft:redstone") // 设置图标
         .withTags(["tech", "energy"]) // 设置标签
