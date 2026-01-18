@@ -148,33 +148,7 @@ QuestApi.rewards(context => {
 });
 ```
 
-### 6.9 任务奖励 (QuestReward)
 
-```javascript
-QuestApi.rewards(context => {
-    // 创建任务奖励
-    context.questReward("quest_reward", "quest_id")
-        .withTitle("任务奖励")
-        .withQuest("another_quest_id") // 要完成的任务ID
-        .withIcon("minecraft:book") // 设置图标
-        .withTags(["reward", "quest"]) // 设置标签
-        .disableToast(false); // 禁用提示
-});
-```
-
-### 6.10 表格奖励 (TableReward)
-
-```javascript
-QuestApi.rewards(context => {
-    // 创建表格奖励
-    context.tableReward("table_reward", "quest_id")
-        .withTitle("表格奖励")
-        .withTable("reward_table_id") // 奖励表ID
-        .withIcon("minecraft:chest") // 设置图标
-        .withTags(["reward", "table"]) // 设置标签
-        .disableToast(false); // 禁用提示
-});
-```
 
 ### 6.11 标记奖励 (ToastReward)
 
@@ -183,7 +157,7 @@ QuestApi.rewards(context => {
     // 创建标记奖励
     context.toastReward("toast_reward", "quest_id")
         .withTitle("标记奖励")
-        .withMessage("恭喜完成任务!") // 显示的消息
+        .withDescription("恭喜完成任务!") 
         .withIcon("minecraft:paper") // 设置图标
         .withTags(["reward", "toast"]) // 设置标签
         .disableToast(false); // 禁用提示
@@ -213,7 +187,7 @@ QuestApi.rewards(context => {
         
     context.toastReward("toast", "quest_id")
         .withTitle("标记奖励")
-        .withMessage("恭喜完成任务!")
+        .withDescription("恭喜完成任务!") 
         .withIcon("minecraft:paper");
 });
 ```
