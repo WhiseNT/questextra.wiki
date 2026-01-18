@@ -8,7 +8,6 @@ QuestApi.chapter(context => {
     // 创建章节 - 使用单参数方法
     context.chapter("chapter_id")
         .withTitle("章节标题")
-        .withDescription("章节描述")
         .withIcon(ItemStack.of("minecraft:book")) // 设置图标
         .withTags(["tag1", "tag2"]) // 设置标签
         .disableToast(false); // 禁用提示
@@ -19,7 +18,6 @@ QuestApi.chapter(context => {
     // 创建章节 - 使用双参数方法，无需预先设置章节组ID
     context.chapter("chapter_id", "chapter_group_id")
         .withTitle("章节标题")
-        .withDescription("章节描述")
         .withIcon(ItemStack.of("minecraft:book"))
         .withTags(["tag1", "tag2"])
         .disableToast(false);
