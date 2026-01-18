@@ -47,7 +47,6 @@ QuestApi.task(context => {
     // 使用双参数方法创建物品任务目标
     context.itemTask("collect_diamonds", "quest_id")
         .withTitle("收集钻石")
-        .withDescription("收集10个钻石")
         .withItem("minecraft:diamond") // 需要收集的物品
         .withCount(10) // 需要的数量
         .withConsumeItems(Tristate.TRUE) // 是否消耗物品
@@ -68,7 +67,6 @@ QuestApi.task(context => {
     // 创建经验任务目标
     context.xpTask("gain_experience", "quest_id")
         .withTitle("获得经验")
-        .withDescription("获得100点经验值")
         .withValue(100) // 需要的经验值
         .withIcon("minecraft:experience_bottle") // 设置图标
         .withTags(["progression", "experience"]) // 设置标签
@@ -83,7 +81,6 @@ QuestApi.task(context => {
     // 创建击杀任务目标
     context.killTask("kill_zombies", "quest_id")
         .withTitle("击杀僵尸")
-        .withDescription("击杀10只僵尸")
         .withEntity("minecraft:zombie") // 需要击杀的生物
         .withValue(10) // 需要击杀的数量
         .withIcon("minecraft:zombie_spawn_egg") // 设置图标
@@ -99,7 +96,6 @@ QuestApi.task(context => {
     // 创建自定义任务目标
     context.customTask("custom_quest", "quest_id")
         .withTitle("自定义任务")
-        .withDescription("通过自定义逻辑完成的任务")
         .withIcon("minecraft:command_block") // 设置图标
         .withTags(["custom", "scripted"]) // 设置标签
         .disableToast(false); // 禁用提示
@@ -113,7 +109,6 @@ QuestApi.task(context => {
     // 创建进度任务目标
     context.advancementTask("get_diamond_advancement", "quest_id")
         .withTitle("获得钻石进度")
-        .withDescription("达成"获得钻石"进度")
         .withAdvancement("minecraft:story/mine_diamond") // 需要达成的进度
         .withIcon("minecraft:diamond") // 设置图标
         .withTags(["progression", "advancement"]) // 设置标签
@@ -128,7 +123,6 @@ QuestApi.task(context => {
     // 创建维度任务目标
     context.dimensionTask("visit_nether", "quest_id")
         .withTitle("前往下界")
-        .withDescription("进入下界维度")
         .withDimension("minecraft:nether") // 需要前往的维度
         .withIcon("minecraft:nether_portal") // 设置图标
         .withTags(["exploration", "dimension"]) // 设置标签
@@ -143,7 +137,6 @@ QuestApi.task(context => {
     // 创建生物群系任务目标
     context.biomeTask("explore_desert", "quest_id")
         .withTitle("探索沙漠")
-        .withDescription("进入沙漠生物群系")
         .withBiome("minecraft:desert") // 需要探索的生物群系
         .withIcon("minecraft:sand") // 设置图标
         .withTags(["exploration", "biome"]) // 设置标签
@@ -188,7 +181,6 @@ QuestApi.task(context => {
     // 创建能量任务目标
     context.forgeEnergyTask("store_energy", "quest_id")
         .withTitle("存储能量")
-        .withDescription("在设备中存储1000单位能量")
         .withValue(1000) // 需要的能量值
         .withIcon("minecraft:redstone") // 设置图标
         .withTags(["tech", "energy"]) // 设置标签
@@ -203,7 +195,6 @@ QuestApi.task(context => {
     // 创建流体任务目标
     context.fluidTask("collect_water", "quest_id")
         .withTitle("收集水")
-        .withDescription("收集1000mb水")
         .withFluid("minecraft:water") // 需要的流体
         .withValue(1000) // 需要的流体量
         .withIcon("minecraft:water_bucket") // 设置图标
@@ -219,7 +210,6 @@ QuestApi.task(context => {
     // 创建位置任务目标
     context.locationTask("reach_location", "quest_id")
         .withTitle("到达指定位置")
-        .withDescription("到达坐标(100, 64, 100)附近10格范围内")
         .withDimension("minecraft:overworld") // 维度
         .withX(100) // X坐标
         .withY(64) // Y坐标
@@ -238,7 +228,6 @@ QuestApi.task(context => {
     // 创建阶段任务目标
     context.stageTask("reach_stage", "quest_id")
         .withTitle("达成阶段")
-        .withDescription("达成特定游戏阶段")
         .withStage("game_stage_name") // 需要的阶段
         .withIcon("minecraft:book") // 设置图标
         .withTags(["progression", "stage"]) // 设置标签
@@ -253,7 +242,6 @@ QuestApi.task(context => {
     // 创建统计任务目标
     context.statTask("play_time", "quest_id")
         .withTitle("游戏时间")
-        .withDescription("游戏时间达到1000分钟")
         .withStat("minecraft:custom:minecraft:play_one_minute") // 需要的统计
         .withValue(60000) // 需要的统计值（游戏时间以tick为单位）
         .withIcon("minecraft:clock") // 设置图标
@@ -269,7 +257,6 @@ QuestApi.task(context => {
     // 创建结构任务目标
     context.structureTask("find_village", "quest_id")
         .withTitle("找到村庄")
-        .withDescription("找到一个村庄")
         .withStructure("minecraft:village") // 需要探索的结构
         .withIcon("minecraft:map") // 设置图标
         .withTags(["exploration", "structure"]) // 设置标签
